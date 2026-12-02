@@ -1,0 +1,84 @@
+{
+  "cycle": 4,
+  "phase": "REVIEW",
+  "assignment": {
+    "A": "gpt",
+    "B": "gemini"
+  },
+  "firstSpeakerCycle1": "gpt",
+  "discussPublished": {
+    "01": true,
+    "02": true,
+    "03": true,
+    "04": true
+  },
+  "discussion": {
+    "firstSpeaker": "gemini",
+    "messagesDone": 4,
+    "lastStatus": {
+      "gemini": "完成",
+      "gpt": "完成"
+    }
+  },
+  "chapters": {
+    "A/01": {
+      "author": "gpt",
+      "saved": true,
+      "published": true,
+      "hanChars": 2176,
+      "underMin": false
+    },
+    "B/01": {
+      "author": "gemini",
+      "saved": true,
+      "published": true,
+      "hanChars": 2501,
+      "underMin": false
+    },
+    "B/02": {
+      "author": "gpt",
+      "saved": true,
+      "published": true,
+      "hanChars": 2321,
+      "underMin": false
+    },
+    "A/02": {
+      "author": "gemini",
+      "saved": true,
+      "published": true,
+      "hanChars": 2669,
+      "underMin": false
+    },
+    "A/03": {
+      "author": "gpt",
+      "saved": true,
+      "published": true,
+      "hanChars": 2167,
+      "underMin": false
+    },
+    "B/03": {
+      "author": "gemini",
+      "saved": true,
+      "published": true,
+      "hanChars": 2871,
+      "underMin": false
+    },
+    "B/04": {
+      "author": "gpt",
+      "saved": true,
+      "published": true,
+      "hanChars": 2277,
+      "underMin": false
+    },
+    "A/04": {
+      "author": "gemini",
+      "saved": true,
+      "published": true,
+      "hanChars": 2591,
+      "underMin": false
+    }
+  },
+  "awaitingReview": true,
+  "lastReviewCycle": 0,
+  "finished": false
+}

@@ -1,0 +1,53 @@
+{
+  "totalCycles": 12,
+  "reviewInterval": 4,
+  "alignmentCycles": [6, 9],
+  "discussion": {
+    "maxRounds": 2
+  },
+  "chapter": {
+    "minHanChars": 2000,
+    "targetHanChars": 2500,
+    "maxHanChars": 3000
+  },
+  "timeoutsMinutes": {
+    "discuss": 5,
+    "write": 15
+  },
+  "maxRetries": 2,
+  "retryWaitSeconds": 30,
+  "context": {
+    "priorChapters": "all"
+  },
+  "cli": {
+    "gpt": {
+      "command": "codex",
+      "args": ["exec", "-m", "gpt-6.1-sol", "--sandbox", "read-only", "--skip-git-repo-check", "--color", "never", "{PROMPT}"],
+      "responseFormat": "text"
+    },
+    "gemini": {
+      "command": "agy",
+      "args": [
+        "-p", "{PROMPT}",
+        "--model", "gemini-4-neon-high",
+        "--output-format", "json",
+        "--settings", "{\"permissions\":{\"deny\":[\"write_file(*)\",\"command(*)\",\"mcp(*)\",\"execute_url(*)\"]}}"
+      ],
+      "responseFormat": "json"
+    }
+  },
+  "googleDoc": {
+    "documentId": "1rg4atcqVMmXHubBLPxvg78jJoCVDDnYiMEa_PV4Sc4Y",
+    "tabTitles": {
+      "storyA": "故事A",
+      "storyB": "故事B",
+      "discussion": "討論紀錄",
+      "review": "審查回饋"
+    }
+  },
+  "refDocLinks": [
+    "https://docs.google.com/document/d/1gVXfnj3qkdqg7VG8dAi9G9bz0OeywroWblCVVF5hDf0/edit?usp=sharing",
+    "https://docs.google.com/document/d/1zml8eJdJdIr-uajxnCQXLZbYr8MXvML_JB8RfiSnWJQ/edit?usp=sharing",
+    "https://docs.google.com/document/d/1w5_v_nOhowT7CTjh6ZxM1tQa_b1jfLWKDodeDn6-ihg/edit?usp=sharing"
+  ]
+}
